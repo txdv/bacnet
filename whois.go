@@ -1,6 +1,5 @@
 package bacnet
 
-import "C"
 import (
 	"github.com/NubeDev/bacnet/btypes"
 	"github.com/NubeDev/bacnet/encoding"
